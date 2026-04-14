@@ -1,0 +1,166 @@
+[
+  {
+    "id": "flutter",
+    "name": "Flutter",
+    "category": "Framework",
+    "proficiency": "Expert",
+    "yearsOfExperience": 5,
+    "description": "Cross-platform mobile framework for iOS, Android, Web",
+    "featured": true
+  },
+  {
+    "id": "dart",
+    "name": "Dart",
+    "category": "Language",
+    "proficiency": "Expert",
+    "yearsOfExperience": 5,
+    "description": "Primary programming language for Flutter development",
+    "featured": true
+  },
+  {
+    "id": "pos-systems",
+    "name": "POS Systems",
+    "category": "Specialization",
+    "proficiency": "Expert",
+    "yearsOfExperience": 5,
+    "description": "Point of Sale system design and implementation",
+    "featured": true
+  },
+  {
+    "id": "performance-optimization",
+    "name": "Performance Optimization",
+    "category": "Expertise",
+    "proficiency": "Expert",
+    "yearsOfExperience": 5,
+    "description": "50% performance enhancement through rendering optimization and API restructuring",
+    "featured": true
+  },
+  {
+    "id": "rest-apis",
+    "name": "REST APIs",
+    "category": "Backend",
+    "proficiency": "Expert",
+    "yearsOfExperience": 5,
+    "description": "RESTful API integration and design"
+  },
+  {
+    "id": "websockets",
+    "name": "WebSockets",
+    "category": "Backend",
+    "proficiency": "Advanced",
+    "yearsOfExperience": 4,
+    "description": "Real-time bidirectional communication"
+  },
+  {
+    "id": "firebase",
+    "name": "Google Firebase",
+    "category": "Backend",
+    "proficiency": "Advanced",
+    "yearsOfExperience": 4,
+    "description": "Firebase services for backend and real-time database"
+  },
+  {
+    "id": "payment-gateway",
+    "name": "Payment Gateway Integration",
+    "category": "Integration",
+    "proficiency": "Expert",
+    "yearsOfExperience": 5,
+    "description": "Integrating payment processors and gateways"
+  },
+  {
+    "id": "caching",
+    "name": "Caching",
+    "category": "Architecture",
+    "proficiency": "Advanced",
+    "yearsOfExperience": 4,
+    "description": "Data caching strategies and implementation"
+  },
+  {
+    "id": "crashlytics",
+    "name": "Crashlytics",
+    "category": "Tools",
+    "proficiency": "Advanced",
+    "yearsOfExperience": 4,
+    "description": "Error tracking and crash reporting - 80% reduction in crashes"
+  },
+  {
+    "id": "ci-cd",
+    "name": "CI/CD",
+    "category": "DevOps",
+    "proficiency": "Advanced",
+    "yearsOfExperience": 3,
+    "description": "Continuous Integration and Continuous Deployment pipelines"
+  },
+  {
+    "id": "kiosk-devices",
+    "name": "Kiosk Devices",
+    "category": "Hardware",
+    "proficiency": "Advanced",
+    "yearsOfExperience": 3,
+    "description": "Integration with kiosk and hardware devices"
+  },
+  {
+    "id": "kds",
+    "name": "Kitchen Display Systems (KDS)",
+    "category": "Specialization",
+    "proficiency": "Expert",
+    "yearsOfExperience": 4,
+    "description": "KDS design and implementation for restaurant operations"
+  },
+  {
+    "id": "printers",
+    "name": "Printer Integration",
+    "category": "Hardware",
+    "proficiency": "Advanced",
+    "yearsOfExperience": 3,
+    "description": "Integration with receipt and thermal printers"
+  },
+  {
+    "id": "state-management",
+    "name": "State Management",
+    "category": "Architecture",
+    "proficiency": "Advanced",
+    "yearsOfExperience": 5,
+    "description": "Managing application state efficiently"
+  },
+  {
+    "id": "mobile-architecture",
+    "name": "Mobile Architecture",
+    "category": "Architecture",
+    "proficiency": "Expert",
+    "yearsOfExperience": 5,
+    "description": "Designing scalable and maintainable mobile applications"
+  },
+  {
+    "id": "zatca-compliance",
+    "name": "ZATCA Compliance",
+    "category": "Domain",
+    "proficiency": "Advanced",
+    "yearsOfExperience": 2,
+    "description": "Saudi Arabia tax compliance and invoicing standards"
+  },
+  {
+    "id": "woocommerce",
+    "name": "WooCommerce Integration",
+    "category": "Integration",
+    "proficiency": "Intermediate",
+    "yearsOfExperience": 2,
+    "description": "WooCommerce API and WordPress REST integration"
+  },
+  {
+    "id": "unit-testing",
+    "name": "Unit Testing",
+    "category": "Testing",
+    "proficiency": "Advanced",
+    "yearsOfExperience": 3,
+    "description": "Writing comprehensive unit tests for applications"
+  },
+  {
+    "id": "app-store",
+    "name": "App Store Optimization",
+    "category": "Deployment",
+    "proficiency": "Advanced",
+    "yearsOfExperience": 5,
+    "description": "Launching apps on Google Play and Apple App Store - 20+ production apps"
+  }
+]

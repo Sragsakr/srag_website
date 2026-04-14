@@ -1,0 +1,242 @@
+[
+  {
+    "id": "basmala",
+    "name": "Basmala",
+    "category": "Religious",
+    "description": "Islamic app providing essential tools and features to Muslims including Qur'an, hadiths, and remembrances with offline support",
+    "platforms": ["Android"],
+    "storeLinks": {
+      "playStore": "https://play.google.com/store/apps/details?id=com.islam.basmala",
+      "appStore": null
+    },
+    "launchDate": "2019-06-01",
+    "skills": ["flutter", "dart", "caching"],
+    "status": "active",
+    "featured": false
+  },
+  {
+    "id": "mabna",
+    "name": "Mabna",
+    "category": "Platform",
+    "description": "Construction and industrial platform for clients to browse and request services",
+    "platforms": ["Android"],
+    "storeLinks": {
+      "playStore": "https://play.google.com/store/apps/details?id=com.matn.mabna",
+      "appStore": null
+    },
+    "launchDate": "2020-03-15",
+    "skills": ["flutter", "dart", "rest-apis"],
+    "status": "active",
+    "featured": false
+  },
+  {
+    "id": "mast",
+    "name": "Mast",
+    "category": "Discovery",
+    "description": "Store discovery and rating application for users to explore, review, and bookmark featured stores",
+    "platforms": ["iOS"],
+    "storeLinks": {
+      "playStore": null,
+      "appStore": "https://apps.apple.com/us/app/mast/id1671323168"
+    },
+    "launchDate": "2022-08-20",
+    "skills": ["flutter", "dart", "rest-apis"],
+    "status": "active",
+    "featured": false
+  },
+  {
+    "id": "fawtarra-hr",
+    "name": "Fawtarra HR",
+    "category": "HR",
+    "description": "HR management application for payroll, leave management, and attendance tracking",
+    "platforms": ["Android"],
+    "storeLinks": {
+      "playStore": "https://play.google.com/store/apps/details?id=com.Fawtarra.hr",
+      "appStore": null
+    },
+    "launchDate": "2022-05-01",
+    "skills": ["flutter", "dart", "rest-apis"],
+    "status": "active",
+    "featured": false
+  },
+  {
+    "id": "fawtarra-pos",
+    "name": "Fawtarra POS",
+    "category": "POS",
+    "description": "ZATCA-compliant Point of Sale system designed for restaurants featuring invoicing, tax compliance, and item management",
+    "platforms": ["Android"],
+    "storeLinks": {
+      "playStore": "https://play.google.com/store/apps/details?id=com.pos.fawttarra",
+      "appStore": null
+    },
+    "launchDate": "2022-03-15",
+    "skills": ["flutter", "dart", "payment-gateway", "pos-systems", "zatca-compliance"],
+    "status": "active",
+    "featured": true
+  },
+  {
+    "id": "fawtarra-cds",
+    "name": "Fawtarra CDS",
+    "category": "CDS",
+    "description": "Customer display system displaying real-time customer order details during transactions",
+    "platforms": ["iOS"],
+    "storeLinks": {
+      "playStore": null,
+      "appStore": "https://apps.apple.com/us/app/fawtarra-cds/id6477821149"
+    },
+    "launchDate": "2022-09-10",
+    "skills": ["flutter", "dart", "websockets", "state-management"],
+    "status": "active",
+    "featured": false
+  },
+  {
+    "id": "fawtarra-kds",
+    "name": "Fawtarra KDS",
+    "category": "KDS",
+    "description": "Kitchen display system for better order handling presenting kitchen orders directly from the POS",
+    "platforms": ["iOS"],
+    "storeLinks": {
+      "playStore": null,
+      "appStore": "https://apps.apple.com/us/app/fawtarra-kds/id6471657191"
+    },
+    "launchDate": "2022-08-25",
+    "skills": ["flutter", "dart", "websockets", "state-management", "kds"],
+    "status": "active",
+    "featured": true
+  },
+  {
+    "id": "primary-cashier",
+    "name": "Primary Cashier",
+    "category": "POS",
+    "description": "Comprehensive POS system to manage both front-end and kitchen operations with real-time synchronization",
+    "platforms": ["Android"],
+    "storeLinks": {
+      "playStore": "https://play.google.com/store/apps/details?id=com.rahatech.primary&hl=en",
+      "appStore": null
+    },
+    "launchDate": "2023-01-20",
+    "skills": ["flutter", "dart", "pos-systems", "state-management", "payment-gateway"],
+    "status": "active",
+    "featured": true
+  },
+  {
+    "id": "primary-notifier",
+    "name": "Primary Notifier",
+    "category": "Utility",
+    "description": "Notifier application that instantly displays customer orders for improved coordination",
+    "platforms": ["Android"],
+    "storeLinks": {
+      "playStore": "https://play.google.com/store/apps/details?id=com.rahatech.notifier",
+      "appStore": null
+    },
+    "launchDate": "2023-02-15",
+    "skills": ["flutter", "dart", "websockets", "state-management"],
+    "status": "active",
+    "featured": false
+  },
+  {
+    "id": "primary-cds",
+    "name": "Primary CDS",
+    "category": "CDS",
+    "description": "Customer display system that shows order details during the checkout process",
+    "platforms": ["Android"],
+    "storeLinks": {
+      "playStore": "https://play.google.com/store/apps/details?id=com.rahatech.cds",
+      "appStore": null
+    },
+    "launchDate": "2023-03-10",
+    "skills": ["flutter", "dart", "websockets", "state-management"],
+    "status": "active",
+    "featured": false
+  },
+  {
+    "id": "primary-kds",
+    "name": "Primary KDS",
+    "category": "KDS",
+    "description": "Kitchen display system for real-time order handling with intelligent app connected to the POS",
+    "platforms": ["Android"],
+    "storeLinks": {
+      "playStore": "https://play.google.com/store/apps/details?id=com.rahatech.kds",
+      "appStore": null
+    },
+    "launchDate": "2023-04-05",
+    "skills": ["flutter", "dart", "websockets", "state-management", "kds"],
+    "status": "active",
+    "featured": true
+  },
+  {
+    "id": "primary-mc",
+    "name": "Primary MC",
+    "category": "POS",
+    "description": "Mobile cashier application providing a mobile POS solution designed for order handling and management",
+    "platforms": ["Android"],
+    "storeLinks": {
+      "playStore": "https://play.google.com/store/apps/details?id=com.rahatech.primarymc",
+      "appStore": null
+    },
+    "launchDate": "2023-05-12",
+    "skills": ["flutter", "dart", "pos-systems", "mobile-architecture"],
+    "status": "active",
+    "featured": false
+  },
+  {
+    "id": "unique-closet",
+    "name": "Unique Closet",
+    "category": "Kiosk",
+    "description": "Self-ordering kiosk system equipped with printing capabilities and integrations for retail environments",
+    "platforms": ["Android"],
+    "storeLinks": {
+      "playStore": null,
+      "appStore": null
+    },
+    "launchDate": "2020-11-30",
+    "skills": ["flutter", "dart", "printers", "kiosk-devices"],
+    "status": "active",
+    "featured": false
+  },
+  {
+    "id": "pos-mena-mobile",
+    "name": "POS-Mena Mobile",
+    "category": "POS",
+    "description": "Internal POS terminal for small business applications with comprehensive transaction management",
+    "platforms": ["Android"],
+    "storeLinks": {
+      "playStore": null,
+      "appStore": null
+    },
+    "launchDate": "2021-07-20",
+    "skills": ["flutter", "dart", "pos-systems", "payment-gateway"],
+    "status": "active",
+    "featured": false
+  },
+  {
+    "id": "ehab-center",
+    "name": "Ehab Center",
+    "category": "E-commerce",
+    "description": "WooCommerce application with WordPress REST API integration and custom API endpoints for e-commerce operations",
+    "platforms": ["Android"],
+    "storeLinks": {
+      "playStore": "https://play.google.com/store/apps/details?id=com.ehab.center",
+      "appStore": null
+    },
+    "launchDate": "2021-04-10",
+    "skills": ["flutter", "dart", "woocommerce", "rest-apis"],
+    "status": "active",
+    "featured": false
+  },
+  {
+    "id": "posmena-pos",
+    "name": "PosMena POS",
+    "category": "POS",
+    "description": "POS terminal for business applications featuring complete transaction and inventory management",
+    "platforms": ["Android"],
+    "storeLinks": {
+      "playStore": "https://play.google.com/store/apps/details?id=com.posmaena.anoosh",
+      "appStore": null
+    },
+    "launchDate": "2021-09-15",
+    "skills": ["flutter", "dart", "pos-systems", "payment-gateway"],
+    "status": "active",
+    "featured": false
+  }
+]

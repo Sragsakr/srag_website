@@ -1,0 +1,15 @@
+{
+  "name": "Serag Eldin Sabry",
+  "title": "Senior Flutter Developer",
+  "email": "srag.sabry@gmail.com",
+  "phone": "+201220045903",
+  "location": "Alexandria, Egypt",
+  "bio": "Senior Flutter Developer with 5+ years of experience in mobile app performance optimization and scalable POS systems creation. Expertise in rendering optimization and architectural design. Key achievements include enhancing app performance by 50% and reducing application crashes by 80%.",
+  "yearsOfExperience": 5,
+  "profileImage": "/images/profile.jpg",
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/serag-elin-sabry-sakr-6968351aa",
+    "github": "https://github.com/SeragSakr",
+    "twitter": "https://twitter.com/SeragSakr"
+  }
+}

@@ -1,12 +1,13 @@
 {
-    "name": "srag_website",
-    "short_name": "srag_website",
+    "name": "Serag Eldin Sabry - Senior Flutter Developer",
+    "short_name": "Serag Portfolio",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
-    "orientation": "portrait-primary",
+    "background_color": "#ffffff",
+    "theme_color": "#0066cc",
+    "description": "Professional portfolio showcasing 20+ production Flutter applications and expertise in high-performance mobile and POS systems.",
+    "orientation": "any",
+    "scope": "/",
     "prefer_related_applications": false,
     "icons": [
         {

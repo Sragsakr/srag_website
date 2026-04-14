@@ -1,0 +1,47 @@
+[
+  {
+    "id": "exp-1",
+    "title": "Flutter Developer",
+    "company": "Freelance",
+    "startDate": "2019-01-01",
+    "endDate": "2021-12-31",
+    "description": "Built first production Flutter applications with focus on core mobile development concepts and best practices",
+    "skills": ["Flutter", "Dart", "Mobile Development"]
+  },
+  {
+    "id": "exp-2",
+    "title": "Mid-Flutter Developer",
+    "company": "ElNokhba",
+    "startDate": "2021-07-01",
+    "endDate": "2024-05-31",
+    "description": "Developed retail applications with primary focus on reliability and stability. Worked on features enhancing application robustness and user experience in high-traffic retail environments",
+    "skills": ["Flutter", "Dart", "REST APIs", "State Management", "Performance Optimization"]
+  },
+  {
+    "id": "exp-3",
+    "title": "Senior Flutter Developer",
+    "company": "Matn Solutions",
+    "startDate": "2022-05-01",
+    "endDate": "2024-12-31",
+    "description": "Addressed critical performance issues in delivery system applications. Achieved 50% performance enhancement through rendering optimization and API restructuring. Led technical decisions on architecture and scalability",
+    "skills": ["Flutter", "Dart", "Performance Optimization", "Mobile Architecture", "REST APIs"]
+  },
+  {
+    "id": "exp-4",
+    "title": "Senior Flutter Developer (Part-Time)",
+    "company": "Primary",
+    "startDate": "2024-04-01",
+    "endDate": "2024-06-30",
+    "description": "Focused on restaurant POS systems development. Contributed to building scalable and reliable point-of-sale applications with integration of payment gateways and real-time order management",
+    "skills": ["Flutter", "Dart", "POS Systems", "WebSockets", "Payment Gateway Integration"]
+  },
+  {
+    "id": "exp-5",
+    "title": "Senior Flutter Developer",
+    "company": "3D Systems",
+    "startDate": "2024-11-01",
+    "endDate": null,
+    "description": "Leading development of scalable POS systems meeting enterprise requirements. Responsible for architectural design, performance optimization, and team technical guidance. Focus on reliability, security, and production-grade systems",
+    "skills": ["Flutter", "Dart", "POS Systems", "Mobile Architecture", "Performance Optimization", "Leadership"]
+  }
+]

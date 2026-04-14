@@ -1,0 +1,23 @@
+[
+  {
+    "id": "ach-1",
+    "title": "80% Crash Rate Reduction",
+    "description": "Implemented comprehensive error handling and monitoring",
+    "impact": "80%",
+    "category": "Stability"
+  },
+  {
+    "id": "ach-2",
+    "title": "50% Performance Improvement",
+    "description": "Optimized app rendering and data loading",
+    "impact": "50%",
+    "category": "Performance"
+  },
+  {
+    "id": "ach-3",
+    "title": "20+ Production Apps",
+    "description": "Successfully launched and maintained multiple apps",
+    "impact": "20+",
+    "category": "Launch"
+  }
+]

@@ -32,6 +32,9 @@ migrate_working_dir/
 .pub/
 /build/
 /coverage/
+.packages
+.dart_tool/
+pubspec.lock
 
 # Symbolication related
 app.*.symbols
@@ -43,3 +46,46 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# iOS/macOS
+ios/Flutter/Flutter.podspec
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.modulemap
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeralfluttermod/
+ios/Flutter/app.flutterync
+ios/Pods/
+ios/Podfile.lock
+ios/Flutter/flutter_export_environment.sh
+
+# Web
+web/flutter_service_worker.js
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Node (if using any Node tools)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# IDE specific files
+*.sublime-workspace
+*.sublime-project
+*.iml
+
+# Generated files
+
+# OS
+Thumbs.db
+.AppleDouble
+.LSOverride
+._*
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/

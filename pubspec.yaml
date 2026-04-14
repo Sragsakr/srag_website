@@ -1,5 +1,5 @@
 name: srag_website
-description: "A new Flutter project."
+description: "Professional portfolio website showcasing 20+ production Flutter applications for Serag Eldin Sabry, Senior Flutter Developer."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -35,6 +35,21 @@ dependencies:
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
 
+  # HTTP client for API calls and form submission
+  http: ^1.1.0
+
+  # URL launcher for opening app store links
+  url_launcher: ^6.2.0
+
+  # JSON serialization
+  json_serializable: ^6.7.0
+
+  # Shared preferences for client-side rate limiting
+  shared_preferences: ^2.2.0
+
+  # Internationalization for date formatting
+  intl: ^0.19.0
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -45,6 +60,12 @@ dev_dependencies:
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
   flutter_lints: ^6.0.0
+
+  # Code generation for JSON serialization
+  build_runner: ^2.4.0
+
+  # Testing
+  mocktail: ^1.0.0
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
